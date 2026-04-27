@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Xiphos Gourmet Atlas | Privacy & Data Pledge</title>
+    <meta name="description" content="Your privacy matters at Xiphos Gourmet Atlas. Read our transparent privacy policy, GDPR & CCPA compliance, data handling practices, and your rights.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff5f5;
+            color: #2d1b1b;
+            line-height: 1.6;
+        }
+
+        /* Red Theme Header — consistent with contact page */
+        header {
+            background: linear-gradient(135deg, #8b0000, #c0392b);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 5px solid #ffcc00;
+        }
+
+        nav {
+            background-color: #a52a1a;
+            padding: 1rem;
+            text-align: center;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #ffd966;
+        }
+
+        nav li {
+            display: inline-block;
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        /* privacy hero section with red accents */
+        .privacy-hero {
+            background: white;
+            border-radius: 32px;
+            padding: 2rem 2rem 1.8rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 12px 28px rgba(139, 0, 0, 0.08);
+            border-left: 10px solid #b22222;
+            position: relative;
+        }
+
+        .privacy-hero h1 {
+            font-size: 2.4rem;
+            color: #8b0000;
+            margin-bottom: 0.5rem;
+            display: inline-block;
+            border-bottom: 4px solid #ffcc00;
+            padding-bottom: 0.3rem;
+        }
+
+        .last-updated {
+            background: #fff0f0;
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            margin-top: 0.8rem;
+            color: #8b3c2c;
+            font-weight: 500;
+        }
+
+        .policy-grid {
+            display: grid;
+            grid-template-columns: 1fr 2.5fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        /* sticky table of contents (red-themed) */
+        .policy-toc {
+            background: #fff9f9;
+            border-radius: 28px;
+            padding: 1.5rem;
+            border: 1px solid #f0cccc;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.02);
+            position: sticky;
+            top: 1.5rem;
+            height: fit-content;
+        }
+
+        .policy-toc h3 {
+            color: #8b0000;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            border-left: 5px solid #ffcc00;
+            padding-left: 12px;
+        }
+
+        .policy-toc ul {
+            list-style: none;
+        }
+
+        .policy-toc li {
+            margin: 0.8rem 0;
+        }
+
+        .policy-toc a {
+            text-decoration: none;
+            color: #a52a1a;
+            font-weight: 500;
+            transition: 0.2s;
+            display: block;
+            padding: 0.3rem 0.5rem;
+            border-radius: 20px;
+        }
+
+        .policy-toc a:hover {
+            background: #fbe4e4;
+            color: #8b0000;
+            padding-left: 0.8rem;
+        }
+
+        .policy-content {
+            background: white;
+            border-radius: 32px;
+            padding: 2rem;
+            box-shadow: 0 12px 28px rgba(139, 0, 0, 0.05);
+            border-right: 1px solid #f0cfcf;
+        }
+
+        .policy-section {
+            margin-bottom: 2.5rem;
+            scroll-margin-top: 2rem;
+        }
+
+        .policy-section h2 {
+            color: #8b0000;
+            font-size: 1.7rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+            border-bottom: 2px solid #ffcc00;
+            padding-bottom: 5px;
+        }
+
+        .policy-section h3 {
+            color: #b03a2e;
+            margin: 1.2rem 0 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .policy-section p, .policy-section li {
+            color: #3a2a2a;
+            margin-bottom: 0.8rem;
+        }
+
+        .policy-section ul, .policy-section ol {
+            margin-left: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .highlight-box {
+            background: #fff0ed;
+            border-left: 6px solid #c0392b;
+            padding: 1rem 1.5rem;
+            border-radius: 24px;
+            margin: 1.5rem 0;
+        }
+
+        .rights-badge {
+            display: inline-flex;
+            background: #8b000010;
+            padding: 0.2rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            color: #9b2e1e;
+            margin-right: 0.5rem;
+        }
+
+        .contact-privacy-btn {
+            background: linear-gradient(95deg, #8b0000, #c0392b);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.8rem;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.2s;
+            display: inline-block;
+            text-decoration: none;
+            margin-top: 1rem;
+        }
+
+        .contact-privacy-btn:hover {
+            background: linear-gradient(95deg, #6e0000, #9a2a1a);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(139,0,0,0.2);
+        }
+
+        footer {
+            background-color: #2c1810;
+            color: #f0c0a0;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-top: 8px solid #b22222;
+        }
+
+        .cookie-note {
+            background: #fef2e6;
+            border-radius: 20px;
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.85rem;
+            margin-top: 2rem;
+            border: 1px solid #f0cfb5;
+        }
+
+        @media (max-width: 850px) {
+            .policy-grid {
+                grid-template-columns: 1fr;
+            }
+            .policy-toc {
+                position: relative;
+                top: 0;
+            }
+            nav a {
+                margin: 0 0.4rem;
+                font-size: 0.85rem;
+            }
+            .privacy-hero h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍷 Xiphos Gourmet Atlas</h1>
+    <p>Your Privacy, Our Recipe — Trust & Transparency First</p>
+</header>
+
+<nav>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="terms.html">Terms Of Service</a></li>
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="cookies.html">Cookies Policy</a></li>
+</nav>
+
+<div class="container">
+    <!-- breadcrumb red theme -->
+    <div style="margin-bottom: 1.5rem;">
+        <span style="background:#8b000020; padding:0.3rem 1rem; border-radius: 30px;">🔒 / Privacy & Data Protection / Xiphos Gourmet Atlas</span>
+    </div>
+
+    <div class="privacy-hero">
+        <h1>🔐 Privacy Pledge & Data Guardian Policy</h1>
+        <div class="last-updated">📅 Last updated: April 23, 2026 | Effective: May 1, 2026</div>
+        <p style="margin-top: 1.2rem; font-size: 1.05rem;">At <strong>Xiphos Gourmet Atlas</strong>, we treat your personal data like a secret family recipe — with respect, confidentiality, and never shared without consent. This policy explains how we collect, use, store, and protect your information when you interact with our website, contact forms, or culinary community.</p>
+    </div>
+
+    <div class="policy-grid">
+        <!-- Sidebar TOC (red theme) -->
+        <div class="policy-toc">
+            <h3>📖 On this page</h3>
+            <ul>
+                <li><a href="#information-collect">🍅 Information We Collect</a></li>
+                <li><a href="#usage-data">🌶️ How We Use Your Data</a></li>
+                <li><a href="#cookies-tech">🍪 Cookies & Similar Tech</a></li>
+                <li><a href="#data-sharing">🤝 Data Sharing & Third Parties</a></li>
+                <li><a href="#data-security">🛡️ Data Security & Retention</a></li>
+                <li><a href="#your-rights">⚖️ Your Privacy Rights (GDPR/CCPA)</a></li>
+                <li><a href="#children">🧒 Children’s Privacy</a></li>
+                <li><a href="#contact-privacy">📞 Contact Our Privacy Chef</a></li>
+            </ul>
+            <div style="margin-top: 1.5rem; border-top: 1px solid #eccfcf; padding-top: 1rem;">
+                <p style="font-size: 0.8rem;"><span class="rights-badge">✓</span> GDPR Compliant &nbsp;|&nbsp; <span class="rights-badge">✓</span> CCPA Ready</p>
+                <p style="font-size: 0.8rem;">🔔 No selling of personal data — ever.</p>
+            </div>
+        </div>
+
+        <!-- Main privacy content area (rich, detailed) -->
+        <div class="policy-content">
+            <div id="information-collect" class="policy-section">
+                <h2>📋 Information We Collect</h2>
+                <p>We collect limited personal information to enhance your gourmet experience and respond to inquiries. The types of data include:</p>
+                <ul>
+                    <li><strong>Contact form data:</strong> Name, email address, message content, inquiry type (recipe suggestion, collaboration, etc.).</li>
+                    <li><strong>Newsletter signups (if applicable):</strong> Email and name for culinary updates & red-themed recipes.</li>
+                    <li><strong>Automated data:</strong> IP address, browser type, device info, and page interactions via analytics (to improve our website’s flavor).</li>
+                    <li><strong>Cookies & tracking:</strong> Functional and preference cookies (detailed in our <a href="cookies.html" style="color:#b22222;">Cookies Policy</a>).</li>
+                </ul>
+                <div class="highlight-box">
+                    🍷 <strong>Our promise:</strong> We never ask for sensitive personal data (financial, health, or political views). Any data you provide is voluntarily given through our forms.
+                </div>
+            </div>
+
+            <div id="usage-data" class="policy-section">
+                <h2>🔥 How We Use Your Data</h2>
+                <p>Your information helps us craft better culinary experiences and respond to your messages. Specifically, we use data to:</p>
+                <ul>
+                    <li>✔️ Reply to contact requests, collaboration proposals, and recipe inquiries.</li>
+                    <li>✔️ Improve website content, red-themed UI, and customer support quality.</li>
+                    <li>✔️ Send occasional updates about Xiphos Gourmet Atlas events, new recipes, or privacy notices (only if you opt-in).</li>
+                    <li>✔️ Analyze anonymous trends to understand which recipes and pages our community loves most.</li>
+                    <li>✔️ Detect and prevent fraudulent or abusive activities on our platform.</li>
+                </ul>
+                <p>We will never use your personal data for automated decision-making or profiling that significantly affects you.</p>
+            </div>
+
+            <div id="cookies-tech" class="policy-section">
+                <h2>🍪 Cookies & Similar Technologies</h2>
+                <p>Our website uses cookies to remember preferences, analyze site traffic, and provide seamless navigation. Cookies are small text files stored on your device. We use:</p>
+                <ul>
+                    <li><strong>Essential cookies:</strong> Necessary for basic site functionality and form submission.</li>
+                    <li><strong>Analytics cookies:</strong> To count visits and traffic sources (via anonymized data).</li>
+                    <li><strong>Preference cookies:</strong> To remember your language or region for future visits.</li>
+                </ul>
+                <p>You can manage or disable cookies via your browser settings. However, disabling certain cookies may affect user experience. For full details, see our dedicated <a href="cookies.html" style="color:#b22222;">Cookies Policy</a>.</p>
+            </div>
+
+            <div id="data-sharing" class="policy-section">
+                <h2>🤝 Data Sharing & Third Parties</h2>
+                <p><strong>We never sell, trade, or rent your personal data.</strong> However, we may share limited data with trusted partners to operate our website:</p>
+                <ul>
+                    <li><strong>Service providers:</strong> Web hosting, email support, and analytics (e.g., anonymized Google Analytics). These parties are contractually bound to keep your data confidential.</li>
+                    <li><strong>Legal compliance:</strong> If required by law or to protect the rights and safety of Xiphos Gourmet Atlas, our users, or others.</li>
+                    <li><strong>Business transfers:</strong> In the event of a merger or acquisition, your data would remain protected under the same privacy promises.</li>
+                </ul>
+                <div class="highlight-box">
+                    🌍 <strong>International transfers:</strong> Our servers are located in the USA. If you’re visiting from the EU or other regions, we ensure appropriate safeguards (Standard Contractual Clauses) for data protection.
+                </div>
+            </div>
+
+            <div id="data-security" class="policy-section">
+                <h2>🛡️ Data Security & Retention</h2>
+                <p>We implement industry-standard security measures including SSL encryption, firewalls, and regular security audits. Access to personal data is restricted to authorized personnel only (our “culinary privacy guardians”).</p>
+                <p><strong>Retention period:</strong> We retain contact form messages and inquiry data for up to 24 months to manage ongoing conversations, after which they are anonymized or deleted. Newsletter data is kept until you unsubscribe. You can request deletion at any time (see Your Rights).</p>
+                <p>In case of a data breach, we will notify affected users and relevant authorities as required by applicable laws.</p>
+            </div>
+
+            <div id="your-rights" class="policy-section">
+                <h2>⚖️ Your Privacy Rights (GDPR / CCPA / LGPD)</h2>
+                <p>Depending on your location, you have the following rights regarding your personal data:</p>
+                <ul>
+                    <li><strong>Right to Access:</strong> Request a copy of the data we hold about you.</li>
+                    <li><strong>Right to Rectification:</strong> Correct inaccurate or incomplete data.</li>
+                    <li><strong>Right to Erasure (“Right to be Forgotten”):</strong> Ask us to delete your personal data.</li>
+                    <li><strong>Right to Restrict Processing:</strong> Limit how we use your data.</li>
+                    <li><strong>Right to Data Portability:</strong> Receive your data in a structured, machine-readable format.</li>
+                    <li><strong>Right to Object:</strong> Object to processing for direct marketing or legitimate interests.</li>
+                    <li><strong>Right to Withdraw Consent:</strong> If we rely on consent, you may withdraw it anytime.</li>
+                </ul>
+                <p>To exercise any of these rights, please email us at <strong>privacy@xiphosgourmet.com</strong> or use the contact button below. We will respond within 30 days.</p>
+                <a href="contact.html" class="contact-privacy-btn">✉️ Submit Privacy Request via Contact Form</a>
+            </div>
+
+            <div id="children" class="policy-section">
+                <h2>🧒 Children’s Privacy</h2>
+                <p>Xiphos Gourmet Atlas is intended for general audiences and does not knowingly collect personal information from children under 13 years of age (or under 16 in certain jurisdictions). If you believe a child has provided us with personal data, please contact us immediately, and we will delete such information promptly.</p>
+            </div>
+
+            <div id="contact-privacy" class="policy-section">
+                <h2>📞 Contact Our Privacy Chef (DPO)</h2>
+                <p>If you have any questions about this Privacy Policy, data practices, or wish to file a complaint, please contact our Data Protection team:</p>
+                <ul>
+                    <li><strong>Email:</strong> privacy@xiphosgourmet.com</li>
+                    <li><strong>Mail:</strong> Xiphos Gourmet Atlas — Privacy Office, 42 Spice Street, Culinary District, NY 10014, USA</li>
+                    <li><strong>Phone:</strong> +1 (212) 555-8742 (ask for Data Privacy team)</li>
+                </ul>
+                <p>You also have the right to lodge a complaint with your local supervisory authority (e.g., ICO in the UK, CNIL in France, or state Attorney General in the US).</p>
+            </div>
+
+            <div class="cookie-note">
+                📢 <strong>Policy updates:</strong> We may revise this Privacy Policy occasionally. Changes will be posted on this page with an updated “Last updated” date. Continued use of the site implies acceptance. Major changes will be notified via website notice or email.
+            </div>
+        </div>
+    </div>
+
+    <!-- extra section: commitment badge and interactive note -->
+    <div style="background: #fae6e6; border-radius: 28px; padding: 1.6rem; margin-top: 1rem; text-align: center; border: 1px solid #e3bfbf;">
+        <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; align-items: center;">
+            <span style="font-size: 2rem;">🍅</span>
+            <span><strong>Xiphos Gourmet Atlas — red theme, clear conscience.</strong><br> We are committed to upholding the highest data ethics standards.</span>
+            <span style="font-size: 2rem;">🔒</span>
+        </div>
+        <p style="margin-top: 0.8rem;">✅ No hidden trackers, no third-party data brokers. Just authentic culinary passion and respect for your privacy.</p>
+    </div>
+</div>
+
+<footer>
+    <p>📍 Xiphos Gourmet Atlas — 42 Spice Street, Culinary District, NY 10014, USA</p>
+    <p>📞 +1 (212) 555-8742 | ✉️ hello@xiphosgourmet.com | 🔐 Privacy inquiries: privacy@xiphosgourmet.com</p>
+    <p>© 2026 Xiphos Gourmet Atlas — All rights reserved. Your data is safe in our kitchen.</p>
+</footer>
+
+<script>
+    // smooth scrolling for table of contents links
+    const tocLinks = document.querySelectorAll('.policy-toc a');
+    tocLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href').substring(1);
+            const targetElement = document.getElementById(targetId);
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                // optional: add a subtle highlight
+                targetElement.style.transition = 'background 0.3s';
+                targetElement.style.backgroundColor = '#fff0e6';
+                setTimeout(() => {
+                    targetElement.style.backgroundColor = '';
+                }, 800);
+            }
+        });
+    });
+
+    // add interactive console greeting (privacy awareness)
+    console.log("🍷 Xiphos Gourmet Atlas | Privacy Policy loaded — transparency and data protection first.");
+
+    // small interactive badge to simulate privacy confirmation
+    const heroSection = document.querySelector('.privacy-hero');
+    if(heroSection) {
+        const badgeSpan = document.createElement('div');
+        badgeSpan.style.position = 'absolute';
+        badgeSpan.style.bottom = '15px';
+        badgeSpan.style.right = '25px';
+        badgeSpan.style.fontSize = '0.7rem';
+        badgeSpan.style.backgroundColor = '#ffccaa';
+        badgeSpan.style.padding = '0.2rem 0.8rem';
+        badgeSpan.style.borderRadius = '40px';
+        badgeSpan.style.color = '#8b0000';
+        badgeSpan.innerText = '🔒 TRUST VERIFIED';
+        heroSection.style.position = 'relative';
+        heroSection.appendChild(badgeSpan);
+    }
+
+    // mock preference for demo (if user clicks any contact privacy button)
+    const privacyBtn = document.querySelector('.contact-privacy-btn');
+    if(privacyBtn) {
+        privacyBtn.addEventListener('click', function(event) {
+            // it's already a link to contact page, but we can add extra console note
+            console.log("Redirecting to contact page for privacy request — ensure you mention 'PRIVACY REQUEST' in message.");
+        });
+    }
+
+    // adding some dynamic year update in footer if needed (maintain consistency)
+    const footerYear = document.querySelector('footer p:last-child');
+    if(footerYear && footerYear.innerText.includes('2026')) {
+        // keeping current year static but optionally dynamic
+        const currentYear = new Date().getFullYear();
+        if(currentYear !== 2026) {
+            footerYear.innerText = footerYear.innerText.replace('2026', currentYear);
+        }
+    }
+
+    // simulate additional cookie consent note (informative, no intrusive banner, but style)
+    const existingNote = document.querySelector('.cookie-note');
+    if(existingNote) {
+        const moreInfo = document.createElement('p');
+        moreInfo.style.marginTop = '0.8rem';
+        moreInfo.style.fontSize = '0.8rem';
+        moreInfo.innerHTML = '🍪 You can manage cookie preferences via your browser settings. By using this site, you agree to our use of essential cookies.';
+        existingNote.appendChild(moreInfo);
+    }
+
+    // hover effect on TOC items for better accessibility
+    const tocItems = document.querySelectorAll('.policy-toc li a');
+    tocItems.forEach(item => {
+        item.addEventListener('mouseenter', () => {
+            item.style.paddingLeft = '1rem';
+        });
+        item.addEventListener('mouseleave', () => {
+            item.style.paddingLeft = '0.5rem';
+        });
+    });
+</script>
+</body>
+</html>

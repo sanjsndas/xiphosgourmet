@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Xiphos Gourmet Atlas | Cookies Policy — Flavorful & Transparent</title>
+    <meta name="description" content="Learn how Xiphos Gourmet Atlas uses cookies to enhance your culinary journey. Manage your preferences, understand tracking, and savor a transparent digital experience.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff5f5;
+            color: #2d1b1b;
+            line-height: 1.6;
+        }
+
+        /* consistent red theme header & nav */
+        header {
+            background: linear-gradient(135deg, #8b0000, #c0392b);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 5px solid #ffcc00;
+        }
+
+        nav {
+            background-color: #a52a1a;
+            padding: 1rem;
+            text-align: center;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #ffd966;
+        }
+
+        nav li {
+            display: inline-block;
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        /* hero cookie section */
+        .cookie-hero {
+            background: white;
+            border-radius: 32px;
+            padding: 2rem 2rem 1.8rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 12px 28px rgba(139, 0, 0, 0.08);
+            border-left: 10px solid #b22222;
+            position: relative;
+        }
+
+        .cookie-hero h1 {
+            font-size: 2.4rem;
+            color: #8b0000;
+            margin-bottom: 0.5rem;
+            display: inline-block;
+            border-bottom: 4px solid #ffcc00;
+            padding-bottom: 0.3rem;
+        }
+
+        .last-updated {
+            background: #fff0f0;
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            margin-top: 0.8rem;
+            color: #8b3c2c;
+            font-weight: 500;
+        }
+
+        /* cookie control panel */
+        .cookie-control-panel {
+            background: #fff9f0;
+            border-radius: 32px;
+            padding: 1.6rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 20px rgba(139, 0, 0, 0.05);
+            border: 1px solid #f0cfcf;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .pref-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .cookie-pref-btn {
+            background: #8b0000;
+            color: white;
+            border: none;
+            padding: 0.6rem 1.5rem;
+            border-radius: 60px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 0.9rem;
+        }
+
+        .cookie-pref-btn.secondary {
+            background: #c27e6e;
+            background: #a0522d;
+        }
+
+        .cookie-pref-btn:hover {
+            background: #6e0000;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(139,0,0,0.3);
+        }
+
+        .cookie-status-badge {
+            background: #e9ecef;
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #4a2a2a;
+        }
+
+        .policy-grid {
+            display: grid;
+            grid-template-columns: 1fr 2.5fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .policy-toc {
+            background: #fff9f9;
+            border-radius: 28px;
+            padding: 1.5rem;
+            border: 1px solid #f0cccc;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.02);
+            position: sticky;
+            top: 1.5rem;
+            height: fit-content;
+        }
+
+        .policy-toc h3 {
+            color: #8b0000;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            border-left: 5px solid #ffcc00;
+            padding-left: 12px;
+        }
+
+        .policy-toc ul {
+            list-style: none;
+        }
+
+        .policy-toc li {
+            margin: 0.8rem 0;
+        }
+
+        .policy-toc a {
+            text-decoration: none;
+            color: #a52a1a;
+            font-weight: 500;
+            transition: 0.2s;
+            display: block;
+            padding: 0.3rem 0.5rem;
+            border-radius: 20px;
+        }
+
+        .policy-toc a:hover {
+            background: #fbe4e4;
+            color: #8b0000;
+            padding-left: 0.8rem;
+        }
+
+        .policy-content {
+            background: white;
+            border-radius: 32px;
+            padding: 2rem;
+            box-shadow: 0 12px 28px rgba(139, 0, 0, 0.05);
+            border-right: 1px solid #f0cfcf;
+        }
+
+        .policy-section {
+            margin-bottom: 2.5rem;
+            scroll-margin-top: 2rem;
+        }
+
+        .policy-section h2 {
+            color: #8b0000;
+            font-size: 1.7rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+            border-bottom: 2px solid #ffcc00;
+            padding-bottom: 5px;
+        }
+
+        .policy-section h3 {
+            color: #b03a2e;
+            margin: 1.2rem 0 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .cookie-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            background: #fefaf5;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .cookie-table th, .cookie-table td {
+            border: 1px solid #eccfcf;
+            padding: 0.75rem;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .cookie-table th {
+            background: #fae1e1;
+            color: #8b0000;
+            font-weight: bold;
+        }
+
+        .highlight-box {
+            background: #fff0ed;
+            border-left: 6px solid #c0392b;
+            padding: 1rem 1.5rem;
+            border-radius: 24px;
+            margin: 1.5rem 0;
+        }
+
+        footer {
+            background-color: #2c1810;
+            color: #f0c0a0;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-top: 8px solid #b22222;
+        }
+
+        @media (max-width: 850px) {
+            .policy-grid {
+                grid-template-columns: 1fr;
+            }
+            .policy-toc {
+                position: relative;
+                top: 0;
+            }
+            nav a {
+                margin: 0 0.4rem;
+                font-size: 0.85rem;
+            }
+            .cookie-hero h1 {
+                font-size: 1.8rem;
+            }
+            .cookie-control-panel {
+                flex-direction: column;
+                align-items: stretch;
+            }
+        }
+
+        .consent-banner-sim {
+            background: #2c1a12;
+            color: #ffebcd;
+            border-radius: 28px;
+            padding: 1rem 1.5rem;
+            margin-top: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .btn-small {
+            background: #ffcc00;
+            color: #8b0000;
+            border: none;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍪 Xiphos Gourmet Atlas</h1>
+    <p>Cookies with Character — Transparency Served Fresh</p>
+</header>
+
+<nav>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="terms.html">Terms Of Service</a></li>
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="cookies.html">Cookies Policy</a></li>
+</nav>
+
+<div class="container">
+    <div style="margin-bottom: 1.5rem;">
+        <span style="background:#8b000020; padding:0.3rem 1rem; border-radius: 30px;">🍪 / Cookie Guide & Preference Center</span>
+    </div>
+
+    <div class="cookie-hero">
+        <h1>🍪 Your Cookie Companion</h1>
+        <div class="last-updated">📅 Last updated: April 23, 2026 | Effective: May 1, 2026</div>
+        <p style="margin-top: 1.2rem; font-size: 1.05rem;">Just like the perfect shortbread cookie, we use digital cookies to enhance your experience at <strong>Xiphos Gourmet Atlas</strong>. This policy explains what cookies are, which ones we use, and how you can control them. Your privacy matters — no unexpected ingredients.</p>
+    </div>
+
+    <!-- interactive cookie preference panel -->
+    <div class="cookie-control-panel">
+        <div>
+            <strong>🍪 Manage Your Cookie Preferences</strong><br>
+            <span style="font-size: 0.85rem;">Choose which cookies you allow. Essential cookies keep the site running.</span>
+        </div>
+        <div class="pref-buttons">
+            <button id="acceptAllCookies" class="cookie-pref-btn">✅ Accept All Cookies</button>
+            <button id="rejectNonEssential" class="cookie-pref-btn secondary">❌ Reject Non-Essential</button>
+            <button id="savePreferencesBtn" class="cookie-pref-btn">💾 Save Preferences</button>
+        </div>
+        <div id="cookieStatusMessage" class="cookie-status-badge">⚙️ No preferences saved yet</div>
+    </div>
+
+    <div class="policy-grid">
+        <!-- sidebar TOC -->
+        <div class="policy-toc">
+            <h3>📖 Cookie Menu</h3>
+            <ul>
+                <li><a href="#what-are-cookies">🍪 What Are Cookies?</a></li>
+                <li><a href="#cookie-types">📦 Types of Cookies We Use</a></li>
+                <li><a href="#cookie-list">📋 Detailed Cookie List</a></li>
+                <li><a href="#managing-cookies">⚙️ Managing & Disabling Cookies</a></li>
+                <li><a href="#third-party-cookies">🌐 Third-Party Cookies</a></li>
+                <li><a href="#consent-control">📢 Your Consent Choices</a></li>
+                <li><a href="#updates-policy">🔄 Updates to this Policy</a></li>
+                <li><a href="#contact-cookie">📞 Contact Cookie Guardian</a></li>
+            </ul>
+            <div style="margin-top: 1.5rem; border-top: 1px solid #eccfcf; padding-top: 1rem;">
+                <p style="font-size: 0.8rem;"><span class="rights-badge" style="background:#8b000010; padding:0.2rem 0.6rem;">✓</span> GDPR-compliant cookie practices</p>
+                <p style="font-size: 0.8rem;"><span class="rights-badge">✓</span> Opt-out available anytime</p>
+            </div>
+        </div>
+
+        <!-- main cookie content -->
+        <div class="policy-content">
+            <div id="what-are-cookies" class="policy-section">
+                <h2>🍪 What Are Cookies?</h2>
+                <p>Cookies are small text files stored on your device (computer, tablet, or smartphone) when you visit websites. They help us remember your actions and preferences (like language or region) so you don’t have to re-enter them on each visit. At Xiphos Gourmet Atlas, we use cookies to improve site performance, analyze traffic, and deliver a seamless culinary experience.</p>
+                <div class="highlight-box">
+                    🥐 <strong>Freshly baked:</strong> Cookies are not harmful, do not contain viruses, and cannot access your hard drive. They simply make our website more delicious to use.
+                </div>
+            </div>
+
+            <div id="cookie-types" class="policy-section">
+                <h2>📦 Types of Cookies We Use</h2>
+                <ul>
+                    <li><strong>Essential (Strictly Necessary) Cookies:</strong> Required for basic website functions such as navigation, form submissions, and security. You cannot disable these if you wish to use our site.</li>
+                    <li><strong>Functional Cookies:</strong> Remember your preferences (e.g., region, saved settings) to personalize your experience.</li>
+                    <li><strong>Analytics/Performance Cookies:</strong> Collect anonymous information about how visitors use our site — which recipes are popular, page load times, etc. This helps us improve.</li>
+                    <li><strong>Marketing Cookies (Opt-in only):</strong> We currently do <strong>not</strong> serve third-party ads. However, if we ever run promotional campaigns, we will ask for explicit consent first.</li>
+                </ul>
+                <p>We never use cookies to track you across unrelated websites or to sell your data.</p>
+            </div>
+
+            <div id="cookie-list" class="policy-section">
+                <h2>📋 Detailed Cookie List (Xiphos Gourmet Atlas)</h2>
+                <table class="cookie-table">
+                    <thead>
+                        <tr><th>Cookie Name</th><th>Type</th><th>Purpose</th><th>Duration</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>xg_session_id</td><td>Essential</td><td>Maintains user session and form security</td><td>Session</td></tr>
+                        <tr><td>xg_preferences</td><td>Functional</td><td>Remembers language and theme preference (red theme)</td><td>6 months</td></tr>
+                        <tr><td>_ga</td><td>Analytics</td><td>Google Analytics — anonymized traffic stats</td><td>2 years</td></tr>
+                        <tr><td>_gid</td><td>Analytics</td><td>Google Analytics — user journey tracking</td><td>24 hours</td></tr>
+                        <tr><td>cookie_consent_pref</td><td>Essential</td><td>Stores your cookie preferences (accept/reject non-essential)</td><td>12 months</td></tr>
+                        <tr><td>xg_ui_optimized</td><td>Functional</td><td>Enhances UI smoothness and remembers visited sections</td><td>30 days</td></tr>
+                    </tbody>
+                </table>
+                <p>We may update this list occasionally, but we will never add tracking cookies without notifying you.</p>
+            </div>
+
+            <div id="managing-cookies" class="policy-section">
+                <h2>⚙️ Managing & Disabling Cookies</h2>
+                <p>You can control and delete cookies through your browser settings. Most browsers allow you to block third-party cookies, clear existing cookies, or notify you when new cookies are set. Please note that disabling essential cookies may impact functionality, such as form submissions.</p>
+                <ul>
+                    <li><strong>Google Chrome:</strong> Settings → Privacy and Security → Cookies and other site data.</li>
+                    <li><strong>Mozilla Firefox:</strong> Options → Privacy & Security → Cookies and Site Data.</li>
+                    <li><strong>Safari:</strong> Preferences → Privacy → Manage website data.</li>
+                    <li><strong>Microsoft Edge:</strong> Settings → Cookies and site permissions.</li>
+                </ul>
+                <p>Alternatively, use our interactive preference panel above to accept or reject non-essential cookies. Your choice will be saved in a dedicated cookie for 12 months.</p>
+            </div>
+
+            <div id="third-party-cookies" class="policy-section">
+                <h2>🌐 Third-Party Cookies</h2>
+                <p>We partner with trusted analytics providers (Google Analytics) to understand site traffic. These services may set their own cookies (e.g., _ga, _gid) to provide aggregated reports. We have configured them to respect user privacy — IP addresses are anonymized. No third-party advertising networks or behavioral tracking are present.</p>
+                <div class="highlight-box">
+                    🍅 <strong>Our promise:</strong> No shady tracking ingredients. We do not allow third-party targeting cookies for advertising purposes.
+                </div>
+            </div>
+
+            <div id="consent-control" class="policy-section">
+                <h2>📢 Your Consent Choices</h2>
+                <p>When you first visit Xiphos Gourmet Atlas, we display a cookie consent banner (simulated below) allowing you to accept or reject non-essential cookies. You can change your mind at any time by using the <strong>“Manage Preferences”</strong> panel above or clearing your browser cookies.</p>
+                <p>Withdrawing consent will disable analytics and functional cookies, but essential cookies will remain active to ensure core site functionality.</p>
+                <div id="demoConsentBanner" class="consent-banner-sim">
+                    <span>🍪 We use essential cookies to run the site and optional analytics to improve our recipes. Do you accept non-essential cookies?</span>
+                    <div>
+                        <button id="acceptBannerBtn" class="btn-small">Accept All</button>
+                        <button id="rejectBannerBtn" class="btn-small" style="background:#a52a1a; color:white;">Reject Non-Essential</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="updates-policy" class="policy-section">
+                <h2>🔄 Updates to This Cookies Policy</h2>
+                <p>We may revise this policy to reflect changes in technology or legal requirements. Any updates will be posted on this page with a revised “Last updated” date. If we make significant changes that affect your consent, we will notify you via a website banner or email (if applicable).</p>
+            </div>
+
+            <div id="contact-cookie" class="policy-section">
+                <h2>📞 Contact Our Cookie Guardian (Data Privacy Chef)</h2>
+                <p>If you have questions about cookie usage, need to exercise your privacy rights, or wish to request a copy of your data, please reach out:</p>
+                <ul>
+                    <li><strong>Email:</strong> privacy@xiphosgourmet.com</li>
+                    <li><strong>Mail:</strong> Xiphos Gourmet Atlas — Cookie Compliance, 42 Spice Street, Culinary District, NY 10014, USA</li>
+                    <li><strong>Phone:</strong> +1 (212) 555-8742</li>
+                </ul>
+                <a href="contact.html" class="cookie-pref-btn" style="display:inline-block; text-decoration:none; margin-top: 0.5rem;">✉️ Contact Privacy Team</a>
+            </div>
+
+            <div style="background: #fef2e6; border-radius: 20px; padding: 1rem; text-align: center; margin-top: 1.5rem; font-size: 0.85rem;">
+                🍪 By continuing to use our website, you agree to the placement of essential cookies. For non-essential cookies, we rely on your explicit consent via the preference center.
+            </div>
+        </div>
+    </div>
+
+    <!-- extra transparency badge -->
+    <div style="background: #fae6e6; border-radius: 28px; padding: 1rem 1.6rem; margin-top: 1rem; text-align: center; border: 1px solid #e3bfbf;">
+        <span style="font-size: 1.3rem;">🔐</span> <strong>Cookie transparency first:</strong> No surprises, just honest cookie disclosure. We respect “Do Not Track” signals and offer granular controls.
+    </div>
+</div>
+
+<footer>
+    <p>📍 Xiphos Gourmet Atlas — 42 Spice Street, Culinary District, NY 10014, USA</p>
+    <p>📞 +1 (212) 555-8742 | ✉️ hello@xiphosgourmet.com | 🍪 Cookie queries: privacy@xiphosgourmet.com</p>
+    <p>© 2026 Xiphos Gourmet Atlas — All rights reserved. Savor your privacy.</p>
+</footer>
+
+<script>
+    // Helper: set cookie with expiration days
+    function setCookie(name, value, days) {
+        let expires = "";
+        if (days) {
+            const date = new Date();
+            date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+            expires = "; expires=" + date.toUTCString();
+        }
+        document.cookie = name + "=" + (value || "") + expires + "; path=/; SameSite=Lax";
+    }
+
+    function getCookie(name) {
+        const nameEQ = name + "=";
+        const ca = document.cookie.split(';');
+        for(let i = 0; i < ca.length; i++) {
+            let c = ca[i];
+            while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+            if (c.indexOf(nameEQ) === 0) return c.substring(nameEQ.length, c.length);
+        }
+        return null;
+    }
+
+    // apply preferences (disable analytics based on consent)
+    function applyCookiePreferences(preferenceValue) {
+        // preferenceValue can be 'all' (accept all) or 'essential_only' (reject non-essential)
+        if (preferenceValue === 'all') {
+            setCookie('cookie_consent_pref', 'all', 365);
+            document.getElementById('cookieStatusMessage').innerHTML = '✅ Preferences saved: All cookies enabled (essential + analytics/functional)';
+            // enable analytics (in real world would load GA, here just simulate)
+            console.log("Analytics & functional cookies enabled.");
+            // For simulation we could also reload if needed but fine.
+        } else {
+            setCookie('cookie_consent_pref', 'essential_only', 365);
+            document.getElementById('cookieStatusMessage').innerHTML = '🍪 Preferences saved: Only essential cookies allowed. Analytics disabled.';
+            console.log("Non-essential cookies rejected (Google Analytics would be blocked).");
+            // In real scenario, we would disable GA script, but we simulate by just marking status.
+        }
+        // hide demo banner after user chooses preference if it's still visible
+        const banner = document.getElementById('demoConsentBanner');
+        if(banner) banner.style.display = 'none';
+    }
+
+    // Load saved preference on page load
+    function loadSavedPreference() {
+        const savedPref = getCookie('cookie_consent_pref');
+        if (savedPref === 'all') {
+            document.getElementById('cookieStatusMessage').innerHTML = '✅ Current preference: All cookies accepted';
+        } else if (savedPref === 'essential_only') {
+            document.getElementById('cookieStatusMessage').innerHTML = '🍪 Current preference: Essential cookies only (non-essential rejected)';
+        } else {
+            // no preference set, show demo banner (only if not already hidden)
+            document.getElementById('cookieStatusMessage').innerHTML = '⚙️ No preferences saved yet — choose above';
+            // ensure banner visible
+            const banner = document.getElementById('demoConsentBanner');
+            if(banner) banner.style.display = 'flex';
+        }
+    }
+
+    // event listeners
+    document.getElementById('acceptAllCookies').addEventListener('click', () => {
+        applyCookiePreferences('all');
+    });
+    document.getElementById('rejectNonEssential').addEventListener('click', () => {
+        applyCookiePreferences('essential_only');
+    });
+    document.getElementById('savePreferencesBtn').addEventListener('click', () => {
+        // saves based on what? by default we assume current preference? simpler: prompt to choose again? 
+        // Better: just re-apply existing? but we create a small modal? we'll ask to choose again but easiest: show alert with selection.
+        // For UX, show a confirm dialog.
+        const choice = confirm("Do you want to Accept All Cookies? Click OK to accept all, Cancel to reject non-essential cookies.");
+        if (choice) {
+            applyCookiePreferences('all');
+        } else {
+            applyCookiePreferences('essential_only');
+        }
+    });
+
+    // Banner buttons
+    const acceptBanner = document.getElementById('acceptBannerBtn');
+    const rejectBanner = document.getElementById('rejectBannerBtn');
+    if(acceptBanner) {
+        acceptBanner.addEventListener('click', () => {
+            applyCookiePreferences('all');
+        });
+    }
+    if(rejectBanner) {
+        rejectBanner.addEventListener('click', () => {
+            applyCookiePreferences('essential_only');
+        });
+    }
+
+    // smooth scroll for TOC links
+    const tocLinks = document.querySelectorAll('.policy-toc a');
+    tocLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href').substring(1);
+            const targetElement = document.getElementById(targetId);
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                targetElement.style.transition = 'background 0.3s';
+                targetElement.style.backgroundColor = '#fff0e6';
+                setTimeout(() => {
+                    targetElement.style.backgroundColor = '';
+                }, 800);
+            }
+        });
+    });
+
+    // if any cookies have been set, hide banner on load if preference exists
+    window.addEventListener('DOMContentLoaded', () => {
+        loadSavedPreference();
+        const existingPref = getCookie('cookie_consent_pref');
+        if(existingPref) {
+            const banner = document.getElementById('demoConsentBanner');
+            if(banner) banner.style.display = 'none';
+        }
+        // adding decorative highlight to interactive panel
+        console.log("🍪 Xiphos Gourmet Atlas Cookies Policy — your privacy, our priority.");
+    });
+</script>
+</body>
+</html>
